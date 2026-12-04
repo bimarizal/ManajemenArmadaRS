@@ -1,0 +1,71 @@
+# ---------------------------------------------------------------------------
+# SIMARGA — Sistem Manajemen Armada Garasi
+# ---------------------------------------------------------------------------
+
+# --- Dependensi -------------------------------------------------------------
+/node_modules
+/vendor
+
+# --- Build & aset publik ----------------------------------------------------
+/public/build
+/public/hot
+/public/storage
+/public/uploads
+
+# --- Konfigurasi rahasia ----------------------------------------------------
+# Jangan pernah commit berkas .env (berisi kredensial DB, mail, dsb.)
+.env
+.env.*
+!.env.example
+/auth.json
+
+# --- Log & cache framework --------------------------------------------------
+/storage/*.key
+/storage/pail
+*.log
+.phpunit.result.cache
+/.phpunit.cache
+
+# --- Kunci & sertifikat -----------------------------------------------------
+*.pem
+*.key
+!public/*.key
+
+# --- Database lokal ---------------------------------------------------------
+/database/*.sqlite
+/database/*.sqlite-journal
+/database/*.sqlite-shm
+/database/*.sqlite-wal
+/database/dumps
+
+# --- Berkas sistem operasi --------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# --- Editor & IDE -----------------------------------------------------------
+/.idea
+/.nova
+/.vscode
+/.fleet
+/.zed
+.phpactor.json
+*.swp
+*.swo
+*~
+Homestead.json
+Homestead.yaml
+
+# --- Log manajer paket ------------------------------------------------------
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# --- Berkas sementara -------------------------------------------------------
+/.build
+/coverage

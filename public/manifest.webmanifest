@@ -1,0 +1,26 @@
+{
+    "name": "SIMARGA — Sistem Manajemen Armada Garasi",
+    "short_name": "SIMARGA",
+    "description": "Sistem pencatatan BBM, pemakaian unit, servis, dan dokumen armada garasi rumah sakit.",
+    "start_url": "/dashboard",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#f1f5f9",
+    "theme_color": "#047857",
+    "lang": "id",
+    "icons": [
+        {
+            "src": "/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
